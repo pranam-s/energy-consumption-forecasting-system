@@ -66,12 +66,24 @@ Parameters:
 
 1. Clone this repository
 2. Install the required dependencies: `pip install -r requirements.txt`
-3. Run the main script: `python energy_consumption_forecast.py`
+3. Run the main script: `python "Infosys AI internship final project.py"`
 4. The script will load the data, train the models, and launch a Gradio interface for interactive predictions
+
+This repository is preserved as an archived record of the internship submission. The dependency versions in `requirements.txt` are unpinned and were current in 2024; expect to adjust them or the script for current library versions before running it.
 
 ## Data
 
 The dataset used in this project includes historical data on electricity consumption and production from various sources, along with population and GDP data for India from 1990 to 2020.
+
+### Data source and licence
+
+`energy_data.csv` is a snapshot of the **Our World in Data — Energy** dataset, collected and documented by Pablo Rosado, Hannah Ritchie, Edouard Mathieu, and Max Roser:
+
+- Dataset page: https://ourworldindata.org/energy
+- Source repository (legacy release): https://github.com/owid/energy-data
+- Licence: Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/
+
+Our World in Data builds this dataset from third-party sources, including the Energy Institute *Statistical Review of World Energy*, the U.S. Energy Information Administration, Ember, and the Shift Data Portal. Their licence terms apply to those underlying series; check the upstream documentation before redistributing them. The snapshot in this repository was downloaded during the 2024 internship project.
 
 ## Results
 

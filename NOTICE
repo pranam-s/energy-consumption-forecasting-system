@@ -1,0 +1,18 @@
+energy_data.csv
+
+Source: Our World in Data — Energy dataset (legacy release)
+- https://ourworldindata.org/energy
+- https://github.com/owid/energy-data
+
+Authors: Pablo Rosado, Hannah Ritchie, Edouard Mathieu, and Max Roser.
+
+Licence: Creative Commons Attribution 4.0 International (CC BY 4.0)
+- https://creativecommons.org/licenses/by/4.0/
+
+Underlying series come from third-party sources (including the Energy Institute
+Statistical Review of World Energy, the U.S. Energy Information Administration,
+Ember, and the Shift Data Portal); their original licence terms apply. See the
+Our World in Data repository for full source details and citation guidance.
+
+The CSV snapshot in this repository was downloaded for the 2024 Infosys
+Springboard AI internship project.
